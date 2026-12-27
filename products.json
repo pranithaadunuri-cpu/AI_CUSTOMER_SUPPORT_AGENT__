@@ -1,0 +1,25 @@
+{
+    "products":[
+      {
+        "id":101,
+        "name":"Wireless headphones",
+        "price":1999,
+        "category":"Electronics",
+        "description":"Wireless headphones with good sound quality"
+      },
+      {
+        "id":102,
+        "name":"smart watch",
+        "price":2499,
+        "category":"Electronics",
+        "description":"smartwatch with fitness tracking"
+      },
+      {
+        "id":103,
+        "name":"travel backup",
+        "price":999,
+        "category":"bags",
+        "description":"lightweight backpack for daily use"
+      }
+    ]
+}

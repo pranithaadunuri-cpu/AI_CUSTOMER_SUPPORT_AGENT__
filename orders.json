@@ -1,0 +1,25 @@
+{
+  "orders": [
+    {
+      "order_id": 1001,
+      "customer_name": "Rahul",
+      "product": "Wireless Headphones",
+      "status": "Shipped",
+      "delivery_date": "2026-12-07"
+    },
+    {
+      "order_id": 1002,
+      "customer_name": "Priya",
+      "product": "Smart Watch",
+      "status": "Processing",
+      "delivery_date": "2026-12-10"
+    },
+    {
+      "order_id": 1003,
+      "customer_name": "Arjun",
+      "product": "Travel Backpack",
+      "status": "Delivered",
+      "delivery_date": "2026-12-03"
+    }
+  ]
+}
